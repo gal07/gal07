@@ -4,7 +4,7 @@
 
 **Software Engineer | Agentic AI & AI Integration**
 
-Jakarta, Indonesia · [LinkedIn](https://linkedin.com/in/galihkurnia) · [X](https://twitter.com/gg07658)
+Jakarta, Indonesia · [LinkedIn](https://linkedin.com/in/galihkurnia)
 
 </div>
 
