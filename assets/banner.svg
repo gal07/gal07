@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Galih Kurnia. Software Engineer, Agentic AI and AI Integration. Jakarta, Indonesia.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#1D140F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="912" cy="150" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF6B35" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .wire { fill: none; stroke: #FF6B35; stroke-opacity: 0.6; stroke-width: 2; stroke-dasharray: 4 8; animation: flow 1.2s linear infinite; }
+    .node { fill: #161B22; stroke: #30363D; stroke-width: 1.5; }
+    .icon { fill: none; stroke: #C9D1D9; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .label { fill: #8B949E; font-size: 13px; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 0.9; } }
+    @media (prefers-reduced-motion: reduce) { .wire, .blink, .pulse { animation: none; } }
+  </style>
+
+  <!-- Card background -->
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="20" fill="none" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Identity -->
+  <text x="64" y="88" class="mono" font-size="18" fill="#8B949E"><tspan fill="#FF6B35">$</tspan> whoami</text>
+  <text x="62" y="160" class="sans" font-size="66" font-weight="800" fill="#F0F6FC" letter-spacing="-1.5">Galih Kurnia</text>
+  <text x="64" y="206" class="mono" font-size="21" fill="#FF8552">Software Engineer | Agentic AI &amp; AI Integration<tspan class="blink" fill="#F0F6FC">_</tspan></text>
+  <text x="64" y="250" class="sans" font-size="16" fill="#8B949E">Jakarta, Indonesia</text>
+
+  <!-- Agent workflow graph -->
+  <path class="wire" d="M796 150 L872 150"/>
+  <path class="wire" d="M952 150 C1010 150 1010 70 1066 70"/>
+  <path class="wire" d="M952 150 L1066 150"/>
+  <path class="wire" d="M952 150 C1010 150 1010 230 1066 230"/>
+
+  <circle r="4" fill="#FF6B35">
+    <animateMotion dur="1.6s" repeatCount="indefinite" path="M796 150 L872 150"/>
+  </circle>
+  <circle r="4" fill="#FF6B35">
+    <animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite" path="M952 150 C1010 150 1010 70 1066 70"/>
+  </circle>
+  <circle r="4" fill="#FF6B35">
+    <animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite" path="M952 150 L1066 150"/>
+  </circle>
+  <circle r="4" fill="#FF6B35">
+    <animateMotion dur="2.4s" begin="-0.2s" repeatCount="indefinite" path="M952 150 C1010 150 1010 230 1066 230"/>
+  </circle>
+
+  <!-- Trigger node -->
+  <rect class="node" x="740" y="122" width="56" height="56" rx="14"/>
+  <path class="icon" d="M771 136 L760 152 L768 152 L765 164 L776 148 L768 148 Z"/>
+  <text x="768" y="198" class="mono label" text-anchor="middle">trigger</text>
+
+  <!-- Agent node -->
+  <rect x="866" y="104" width="92" height="92" rx="26" fill="none" stroke="#FF6B35" stroke-width="1.5" class="pulse"/>
+  <rect x="872" y="110" width="80" height="80" rx="20" fill="#1B1F26" stroke="#FF6B35" stroke-width="2"/>
+  <path d="M912 128 C914 142 920 148 934 150 C920 152 914 158 912 172 C910 158 904 152 890 150 C904 148 910 142 912 128 Z" fill="#FF6B35"/>
+  <text x="912" y="218" class="mono label" text-anchor="middle" fill="#FF8552" style="fill:#FF8552">agent</text>
+
+  <!-- Model node -->
+  <rect class="node" x="1066" y="44" width="52" height="52" rx="13"/>
+  <path class="icon" d="M1092 58 L1102 64 L1102 76 L1092 82 L1082 76 L1082 64 Z"/>
+  <text x="1128" y="75" class="mono label">model</text>
+
+  <!-- Tools node -->
+  <rect class="node" x="1066" y="124" width="52" height="52" rx="13"/>
+  <path class="icon" d="M1087 140 C1083 140 1085 150 1081 150 C1085 150 1083 160 1087 160"/>
+  <path class="icon" d="M1097 140 C1101 140 1099 150 1103 150 C1099 150 1101 160 1097 160"/>
+  <text x="1128" y="155" class="mono label">tools</text>
+
+  <!-- Memory node -->
+  <rect class="node" x="1066" y="204" width="52" height="52" rx="13"/>
+  <ellipse class="icon" cx="1092" cy="222" rx="10" ry="4"/>
+  <path class="icon" d="M1082 222 V238 C1082 243.5 1102 243.5 1102 238 V222"/>
+  <path class="icon" d="M1082 230 C1082 235.5 1102 235.5 1102 230"/>
+  <text x="1128" y="235" class="mono label">memory</text>
+</svg>
