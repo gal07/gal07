@@ -129,3 +129,13 @@ Earlier Go work: [golang-mysql](https://github.com/gal07/golang-mysql) (REST API
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 </div>
+
+## 🐍 Contributions
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gal07/gal07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gal07/gal07/output/github-snake.svg" />
+  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/gal07/gal07/output/github-snake.svg" width="100%" />
+</picture>
+</div>
