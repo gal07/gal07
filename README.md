@@ -130,6 +130,12 @@ Earlier Go work: [golang-mysql](https://github.com/gal07/golang-mysql) (REST API
 
 </div>
 
+## 🌙 Right now
+
+<div align="center">
+  <img src="./assets/pixel-room.svg" alt="Pixel art night room: a developer typing at a desk while a cat sleeps and the servers blink" width="100%" />
+</div>
+
 ## 🐍 Contributions
 
 <div align="center">
