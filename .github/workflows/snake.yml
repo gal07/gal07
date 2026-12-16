@@ -15,7 +15,7 @@ jobs:
         with:
           github_user_name: gal07
           outputs: |
-            dist/github-snake-dark.svg?color_snake=FF6B35&color_dots=0D1117,3178C6,FF3E00,BC52EE,00ADD8,FFCA28
+            dist/github-snake-dark.svg?color_snake=%23FF6B35&color_dots=%23161B22,%233178C6,%23FF3E00,%23BC52EE,%2300ADD8,%23FFCA28
             dist/github-snake.svg
 
       - uses: crazy-max/ghaction-github-pages@v3
