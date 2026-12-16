@@ -133,15 +133,5 @@ Earlier Go work: [golang-mysql](https://github.com/gal07/golang-mysql) (REST API
 ## 🌙 Right now
 
 <div align="center">
-  <img src="./assets/pixel-room.svg" alt="Pixel art night room: a developer typing at a desk while a cat sleeps and the servers blink" width="100%" />
-</div>
-
-## 🐍 Contributions
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gal07/gal07/output/builder-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gal07/gal07/output/builder-light.svg" />
-  <img alt="Builder jumping across my GitHub contribution graph" src="https://raw.githubusercontent.com/gal07/gal07/output/builder-light.svg" width="100%" />
-</picture>
+  <img src="./assets/agent-workshop.svg" alt="Pixel art: a software engineer coding with AI agents, an automation workflow board, a conveyor of data processed by an agent, and app integrations feeding the monitor" width="100%" />
 </div>
